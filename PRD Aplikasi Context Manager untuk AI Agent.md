@@ -4,7 +4,7 @@
 
 ## Ringkasan
 
-Aplikasi desktop ini membuat, membaca, dan menyimpan context dari banyak project di satu tempat, lalu memasangkan tiap project dengan folder context miliknya sendiri. Nama produknya Kawgo, singkatan dari Knowledge for Agent, Woven as a Graph and Organized. Dokumen ini menyebutnya “Aplikasi”.
+Aplikasi desktop ini membuat, membaca, dan menyimpan context dari banyak project di satu tempat, lalu memasangkan tiap project dengan folder context miliknya sendiri. Nama produknya Kawgo, singkatan dari Knowledge for Agents, Woven as a Graph and Organized. Dokumen ini menyebutnya “Aplikasi”.
 
 **Masalah.** Context project tercecer di banyak folder dan percakapan. Setiap kali memakai AI agent, developer harus menjelaskan ulang arsitektur, keputusan, dan istilah project.
 

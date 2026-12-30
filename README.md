@@ -1,8 +1,8 @@
 # Kawgo
 
-![Kawgo: Knowledge for Agent, Woven as a Graph and Organized](branding/08-social/kawgo-readme-banner.png)
+![Kawgo: Knowledge for Agents, Woven as a Graph and Organized](branding/08-social/kawgo-readme-banner.png)
 
-Aplikasi desktop untuk menyimpan context banyak project di satu tempat dan mengarahkan AI agent ke context yang sesuai. Kawgo adalah singkatan dari **K**nowledge for **A**gent, **W**oven as a **G**raph and **O**rganized. Rancangan lengkapnya ada di [PRD](<PRD Aplikasi Context Manager untuk AI Agent.md>).
+Aplikasi desktop untuk menyimpan context banyak project di satu tempat dan mengarahkan AI agent ke context yang sesuai. Kawgo adalah singkatan dari **K**nowledge for **A**gents, **W**oven as a **G**raph and **O**rganized. Rancangan lengkapnya ada di [PRD](<PRD Aplikasi Context Manager untuk AI Agent.md>).
 
 ## Status
 
