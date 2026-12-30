@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1462">
+<g id="spokes" stroke="#00EACD" stroke-width="54">
+<path id="spoke-1" d="M512 407L512 170"/>
+<path id="spoke-2" d="M612 480L837 406"/>
+<path id="spoke-3" d="M574 597L713 789"/>
+<path id="spoke-4" d="M450 597L311 789"/>
+<path id="spoke-5" d="M412 480L187 406"/>
+</g>
+</svg>

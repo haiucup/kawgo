@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<g stroke="#F8FAFC" stroke-width="84">
+<path d="M512 367L512 182"/>
+<path d="M650 467L826 410"/>
+<path d="M597 629L706 779"/>
+<path d="M427 629L318 779"/>
+<path d="M374 467L198 410"/>
+</g>
+<g fill="#F8FAFC">
+<circle cx="512" cy="182" r="100"/>
+<circle cx="826" cy="410" r="100"/>
+<circle cx="706" cy="779" r="100"/>
+<circle cx="318" cy="779" r="100"/>
+<circle cx="198" cy="410" r="100"/>
+</g>
+<circle cx="512" cy="512" r="125" fill="#F8FAFC"/>
+</svg>

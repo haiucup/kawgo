@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<style>
+@media (prefers-reduced-motion:no-preference){
+#nodes>circle{transform-box:fill-box;transform-origin:center;animation:pulse 1.5s ease-in-out infinite}
+[id^=spoke-]{animation:fade 1.5s ease-in-out infinite}
+#node-center{transform-box:fill-box;transform-origin:center;animation:beat 1.5s ease-in-out infinite}
+#nodes>#node-1{animation-delay:0.0s}#spoke-1{animation-delay:0.0s}
+#nodes>#node-2{animation-delay:0.3s}#spoke-2{animation-delay:0.3s}
+#nodes>#node-3{animation-delay:0.6s}#spoke-3{animation-delay:0.6s}
+#nodes>#node-4{animation-delay:0.9s}#spoke-4{animation-delay:0.9s}
+#nodes>#node-5{animation-delay:1.2s}#spoke-5{animation-delay:1.2s}
+@keyframes pulse{0%,60%,100%{transform:scale(.85);fill:#0B7A78}25%{transform:scale(1.1);fill:#00EACD}}
+@keyframes fade{0%,60%,100%{stroke:#0B7A78}25%{stroke:#00EACD}}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+}
+</style>
+<rect id="background" width="1024" height="1024" rx="160" fill="#0C142F"/>
+<g id="ring" fill="none" stroke="#00EACD" stroke-width="48">
+<path id="ring-arc-1" d="M608 184A342 342 0 0 1 795 319"/>
+<path id="ring-arc-2" d="M854 502A342 342 0 0 1 783 721"/>
+<path id="ring-arc-3" d="M627 834A342 342 0 0 1 397 834"/>
+<path id="ring-arc-4" d="M241 721A342 342 0 0 1 170 502"/>
+<path id="ring-arc-5" d="M229 319A342 342 0 0 1 416 184"/>
+</g>
+<g id="spokes" stroke="#00EACD" stroke-width="54">
+<path id="spoke-1" d="M512 407L512 170"/>
+<path id="spoke-2" d="M612 480L837 406"/>
+<path id="spoke-3" d="M574 597L713 789"/>
+<path id="spoke-4" d="M450 597L311 789"/>
+<path id="spoke-5" d="M412 480L187 406"/>
+</g>
+<g id="nodes" fill="#00EACD">
+<circle id="node-1" cx="512" cy="170" r="77"/>
+<circle id="node-2" cx="837" cy="406" r="77"/>
+<circle id="node-3" cx="713" cy="789" r="77"/>
+<circle id="node-4" cx="311" cy="789" r="77"/>
+<circle id="node-5" cx="187" cy="406" r="77"/>
+</g>
+<circle id="node-center" cx="512" cy="512" r="95" fill="#FFAA00"/>
+</svg>
